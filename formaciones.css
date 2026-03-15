@@ -1,0 +1,77 @@
+/*En conclusion aqui quite el boddy, agregue el formación individual con su padding superior
+e inferior, y nada más*/
+
+/* Estilos generales */
+.formacion{
+  width: 100%;
+  background: linear-gradient(to bottom, #ffffff, #e3e6e9);
+  font-family: "Poppins", sans-serif; /* Tipografía más moderna */
+  color: #333; /* Texto oscuro */
+  padding: 60px 20px; /* Aumentar el padding para dar más espacio */
+}
+/* Ajuste específico para pantallas menores a 768px */
+@media screen and (max-width: 768px) {
+  .formacion {
+    height: auto;  /* Permitir que el contenedor crezca según el contenido */
+    min-height: 100vh;  /* Asegura que el contenedor ocupe toda la altura de la pantalla */
+  }
+
+  .formacion .col-md-5 {
+    width: 100%;
+  }
+
+  .formacion {
+    margin: 0 auto;
+  }
+}
+
+/* Estilo de las tarjetas de formación */
+.formacion-card {
+  width: 100%;
+  max-width: 300px;
+  padding: 15px;
+  text-align: center;
+  background: #eee5e5;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  border: 3px solid #7292da;
+}
+
+/* Animación al pasar el mouse */
+.formacion-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Enlaces de títulos */
+.formacion-titulo {
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none !important;
+  color: #d32f2f; /* Rojo */
+}
+
+.formacion-titulo:hover {
+  text-decoration: underline;
+}
+
+/* Lista de subtalleres */
+.formacion-lista {
+  list-style: none;
+  padding: 0;
+}
+
+.formacion-lista li {
+  padding: 5px 0;
+}
+
+.formacion-lista li a {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+}
+
+.formacion-lista li a:hover {
+  color: #083de9; /* Azul */
+}

@@ -1,0 +1,158 @@
+/* Scrollbar */
+html::-webkit-scrollbar-track {
+  background: rgba(200, 200, 200, 0.1); /* Gris suave para el fondo */
+}
+
+html::-webkit-scrollbar-thumb {
+  background: rgba(169, 169, 169, 0.7); /* Gris claro */
+  border-radius: 10px;
+}
+
+html::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Navbar */
+#navbar {
+  background-color: #0e0303; /* Gris suave para la barra de navegación */
+  font-family: "Roboto", sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  left: 50px; /* Mueve la barra un poco más a la izquierda */
+}
+
+
+#logo img {
+  width: 100px;
+  margin-left: 80px; /* Ajuste a la izquierda */
+}
+
+
+/* Navbar Links */
+.navbar-nav {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin-left: 30px;
+  align-items: center; /* Asegura que los elementos se alineen al centro */
+  margin-left: 8%; /* Aplica margen a la izquierda */
+  margin-right:8%; /* Aplica margen a la derecha */
+}
+
+.nav-item .nav-link {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 10px 50px; /* Espaciado ajustado */
+  border-radius: 5px;
+  text-transform: uppercase; /* Hace los textos más llamativos */
+  font-size: 16px;
+  transition: all 0.3s ease-in-out;
+}
+
+.nav-item .nav-link:hover {
+  background: #e72c2c;
+  color: #fff;
+  transform: scale(1.05); /* Efecto de hover */
+}
+
+/* Navbar Links - Hover efecto suave */
+.navbar-nav .nav-link {
+  transition: all 0.3s ease;
+}
+
+.nav-item .nav-link:focus,
+.nav-item .nav-link:hover {
+  background-color: #e72c2c;
+  transform: scale(1.05);
+  color: #fff;
+  border-radius: 10px;
+}
+
+/* Navbar en pantallas pequeñas */
+@media screen and (max-width: 1036px) {
+  /*quité el padding*/
+  #navbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    
+  }
+  /*quité el gap*/
+  .navbar-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    
+  }
+  /*quité el width*/
+  .nav-item {
+    text-align: center;
+  }
+}
+
+
+@media screen and (max-width: 768px) {
+  .navbar-nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .nav-item {
+    width: 100%;
+    text-align: center;
+  }
+
+  #logo img {
+    margin-bottom: 10px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  #navbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #logo img {
+    margin-bottom: 10px;
+  }
+
+  .navbar-nav {
+    width: 100%;
+  }
+
+  .nav-item {
+    width: 100%;
+    padding: 10px 0;
+  }
+
+  /* Ajuste de tamaño para enlaces en pantallas pequeñas */
+  .nav-link {
+    font-size: 12px;
+    padding: 8px 15px; /* Ajuste del tamaño del padding */
+  }
+}
+
+.nav-item .nav-link {
+  color: white !important; /* Asegura que todas las opciones sean blancas */
+  font-weight: bold;
+}
+
+.nav-item .nav-link.active {
+  color: white !important; /* Asegura que PRINCIPAL sea blanca */
+  background-color: transparent !important; /* Evita cambios de fondo que puedan ocultar el texto */
+}
+
+.nav-item .nav-link:hover,
+.nav-item .nav-link.active:hover {
+  background: #e72c2c !important;
+  color: #fff !important;
+  transform: scale(1.05) !important;
+  border-radius: 10px !important;
+}

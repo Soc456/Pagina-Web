@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap'); 
+/*En conclusion aqui quite el boddy, quite eso de talleres, formacion y corporatvios y solo lo enfoque a talleres
+modifique ese expacio de talleres, modifique el hadding para que se vea más garande,
+de igual manera el container2 y container2row*/
+
+
+
+
+/*Elimine el boddy*/
+
+/* Talleres, Formaciones, Corporativos */
+.talleres{
+  /*Quite el hight*/
+  width: 100%;
+  background: linear-gradient(to bottom, #ffffff, #e3e6e9);
+  font-family: "Poppins", sans-serif; /* Tipografía más moderna */
+  color: #333; /* Texto oscuro */
+  /*Padding superior e inferior*/
+  padding: 60px 20px; /* Aumentar el padding para dar más espacio */
+}
+/*
+.heading3 {
+  font-family: "Poppins", sans-serif !important; 
+  font-size: 36px;
+  font-weight: 700;
+  text-align: center;
+  border-bottom: 3px solid #e72c2c;
+  padding-bottom: 15px;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+  color: #333;
+}*/
+
+/*Aumente tamaño tamaño en general*/
+.heading3 {
+  font-size: 48px; /* Aumentar tamaño de texto */
+  font-weight: 700;
+  text-align: center;
+  border-bottom: 4px solid #e72c2c; /* Más grueso */
+  padding-bottom: 20px;
+  margin-bottom: 40px;
+  letter-spacing: 1.5px;
+  color: #333;
+}
+
+/*skjskjsk*/
+#container2 {
+  
+  margin-top: 0px;
+  max-width: 600px; /* Aumentar el ancho máximo */
+  margin: 0 auto; /* Centrar el contenedor */
+}
+
+#container2 .row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around; /* Mejor alineación */
+  gap: 10px; /* Espaciado entre columnas */
+}
+
+
+#container2 .col:hover {
+  transform: translateY(-5px); /* Efecto hover */
+}
+
+/* Estilo para las tarjetas */
+.cartaller {
+  background-color: #007bff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: all 0.3s ease-in-out;
+  position: relative;
+  margin-bottom: 12px;
+  border: 2px solid #007bff;
+}
+
+.cartaller:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.cartaller a {
+  display: block;
+  padding: 20px;
+  text-align: center;
+  font-size: 1.2rem;
+  color: #333;
+  font-weight: bold;
+  text-decoration: none;
+  background-color: #f8f8f8;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.cartaller a:hover {
+  background-color: #007bff;
+  color: #fff;
+}
+
+
+
+/* Animaciones */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Animación de entrada para los talleres */
+.cartaller {
+  animation: fadeInUp 0.5s ease-out;
+}
+
+/* Estilo para la lista desplegable */
+.taller-lista {
+  display: none;
+  list-style: none;
+  padding-left: 0;
+  padding-left: 5px;
+}
+
+.taller-lista li a {
+  color: #000000;
+  text-decoration: none;
+}
+
+.taller-lista li a:hover {
+  text-decoration: underline;
+}
+
+

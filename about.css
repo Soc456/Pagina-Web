@@ -1,0 +1,182 @@
+/*Para esta parte solo modifique el html que es colocar este pedazo de codigo 
+<div class="col-lg-6 col-md-12 mb-4 mb-lg-0"> en la parte de imagen para que se centre.
+Me olvidaba, que cuando la imagen este encima y las letras abajo se generaba un espacio asi 
+que cambie en abou.content de responsividad puse 100%
+*/
+/* Modifique el heading3 como las demás secciones laa tienen, y quite h2 en el html*/
+/* About Section */
+#about {
+  width: auto;
+  height: auto;
+  background:linear-gradient(to bottom, #ffffff, #e3e6e9);
+  font-family: "Poppins", sans-serif;
+  padding: 100px;
+  text-align: center;
+  color: #333;
+}
+
+/* Título Principal */
+.heading3{
+  font-size: 48px; /* Aumentar tamaño de texto */
+  font-weight: 700;
+  text-align: center;
+  border-bottom: 4px solid #e72c2c; /* Más grueso */
+  padding-bottom: 20px;
+  margin-bottom: 40px;
+  letter-spacing: 1.5px;
+  color: #333;
+}
+
+/* Imagen */
+.about-image {
+  flex: 1;
+  max-width: 500px;
+  position: relative;
+  margin-top: 50px; /* Ajusta la imagen hacia abajo */
+  margin-bottom: 20px; /* Agrega espacio debajo de la imagen */
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.5s ease, box-shadow 0.3s ease, filter 0.3s ease; /* Asegura el zoom suave y la sombra */
+}
+
+.about-image img:hover {
+  transform: scale(1.1); /* Efecto de zoom al pasar el mouse */
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3); /* Sombra más intensa */
+  filter: brightness(1.1); /* Le da brillo al pasar el ratón */
+}
+
+/* Contenedor */
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 60px;
+  padding: 0 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Contenido de texto */
+.about-content {
+  flex: 1;
+  max-width: 600px;
+  font-size: 18px;
+  line-height: 1.8;
+  text-align: justify;
+  color: #34495e;
+}
+
+.about-content h3 {
+  font-size: 30px;
+  color: #5894c5;
+  font-weight: 700;
+  margin-bottom: 5px;
+  /*Subtitulo centrado*/
+  text-align: center;
+}
+
+.about-content p {
+  font-size: 18px;
+  color: #555555;
+  line-height: 1.8;
+  letter-spacing: 0.5px;
+  margin-top: 20px; /* Aumenta el espacio sobre el subtítulo */
+}
+
+.heading3 {
+  text-align: center;
+  font-size: 32px;
+  font-weight: bold;
+  color: #333;
+  margin-top: 10px; /* Mantiene la distancia desde arriba */
+  padding-top: 10px; /* Opcional, para más espacio arriba */
+}
+
+/* Responsividad */
+
+/* Para pantallas medianas (hasta 992px) */
+@media (max-width: 992px) {
+  #about {
+    padding: 60px 30px;
+  }
+
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px; /* Menos espacio entre imagen y contenido */
+  }
+
+  .about-content {
+    /*Para que ocupe todo el ancho lo cambie a 100%*/
+    max-width: 100%; /* Ajusta el ancho en pantallas más pequeñas */
+    margin-bottom: 20px;
+  }
+
+  .about-image {
+    margin-top: 30px;
+    max-width: 600%; /* Permite que la imagen mantenga su tamaño en pantallas pequeñas */
+    min-width: 100px; /* Evita que la imagen se haga demasiado pequeña */
+  }
+
+  .about-image img {
+    width: 100%;
+  }
+}
+
+/* Para pantallas pequeñas (hasta 768px) */
+@media (max-width: 768px) {
+  .heading3 {
+    font-size: 8vw; /* Tamaño más pequeño en pantallas más pequeñas */
+    margin-bottom: 20px;
+  }
+
+  .about-content h3 {
+    font-size: 5vw;
+  }
+
+  .about-content {
+    font-size: 1.2em;
+    padding-right: 10px; /* Menos espacio en dispositivos pequeños */
+  }
+
+  .about-image img {
+    max-width: 100%;
+    border-radius: 10px;
+  }
+
+  .subheading {
+    font-size: 1.3em; /* Ajuste del subtítulo */
+    margin-top: 15px; /* Menos espacio entre imagen y subtítulo */
+  }
+}
+
+/* Para pantallas extra pequeñas (hasta 480px) */
+@media (max-width: 480px) {
+  .heading3 {
+    font-size: 9vw;
+    margin-bottom: 15px;
+  }
+
+  .about-content h3 {
+    font-size: 6vw;
+  }
+
+  .about-content {
+    font-size: 1.1em;
+  }
+
+  .about-image img {
+    max-width: 100%;
+    margin-top: 20px;
+  }
+
+  .subheading {
+    font-size: 1.2em;
+    margin-top: 10px;
+  }
+}

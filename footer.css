@@ -1,0 +1,302 @@
+/* Estilo general del footer */
+footer {
+  background-color: #000000; /* Fondo oscuro elegante */
+  color: #ffffff; /* Texto blanco para mejor contraste */
+  position: relative; /* Para el botón de volver arriba */
+  opacity: 0; /* Inicialmente oculto */
+  padding: 15px;
+  visibility: hidden; /* Inicialmente invisible */
+  transition: opacity 0.5s ease, visibility 0.5s ease; /* Transición de opacidad y visibilidad */
+  z-index: 1; /* Asegura que el footer esté detrás del ícono flotante */
+  padding-top: 40px; /* Aumenta el espacio interno superior */
+  margin-top: 20px;  /* Aumenta el espacio externo superior */
+}
+
+/* Centrar el título de redes sociales */
+.right .contentfo h2 {
+  text-align: center; /* Centra el título */
+  width: 100%; /* Asegura que ocupe todo el ancho disponible */
+  margin-bottom: 20px; /* Espacio entre el título y los iconos */
+}
+
+/* Centrar los iconos de redes sociales */
+.right .contentfo .social {
+  display: flex;
+  justify-content: center; /* Centra los iconos de redes sociales */
+  gap: 15px; /* Espacio entre los iconos */
+  width: 70%; /* Asegura que ocupe todo el ancho disponible */
+}
+
+/* Centrar los iconos de redes sociales en pantallas menores a 1024px */
+@media screen and (max-width: 1024px) {
+
+
+  /* Centrar los iconos de redes sociales */
+.right .contentfo .social {
+  width: 40%; /* Asegura que ocupe todo el ancho disponible */
+}
+
+  /* Ajustar los iconos de redes sociales para que tengan un margen entre ellos */
+  .right .contentfo .social a span {
+    margin: 0 10px; /* Espacio entre los iconos */
+  }
+}
+
+
+
+.right .contentfo .social a:hover {
+  color: #ff2f00;
+  transform: scale(1.1);
+}
+
+
+.contentfo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.contentfo h3 {
+  font-size: 40px;
+  color: #e0e7e9;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+  font-weight: 600;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+  line-height: 1.2;
+  animation: fadeInBounce 1.2s ease-out;
+}
+
+/* Pantallas pequeñas */
+@media screen and (max-width: 768px) {
+
+  .contentfo{
+    align-items: center;
+  }
+  .contentfo h3 {
+    font-size: 32px;
+  }
+}
+
+/* Animación de desvanecimiento */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    visibility: hidden;
+  }
+  100% {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+/* Agregar la clase 'fadeIn' al footer cuando esté visible en la pantalla */
+footer.visible {
+  animation: fadeIn 1s forwards; /* Aplica la animación cuando la clase 'visible' esté activa */
+}
+
+/* Estilo para las secciones del footer */
+.containerFooter {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  gap: 20px;
+}
+
+.containerFooter .section {
+  flex-basis: 30%;
+  padding: 10px;
+  box-sizing: border-box;
+  min-width: 250px;
+}
+
+/* Títulos de las secciones */
+.section h2 {
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  color: #f4f4f4;
+  border-bottom: 2px solid #ff0000;
+  display: inline-block;
+}
+
+
+/* Párrafos dentro del contenido */
+.section .contentfo p,
+.section .contentfo .text {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #d9d9d9;
+}
+
+/* Iconos de contacto */
+.section .contentfo .icon-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: 5px;
+}
+
+.section .contentfo .icon-container .fas {
+  font-size: 1.5rem;
+  background: #2c2c2c;
+  height: 40px;
+  width: 40px;
+  line-height: 40px;
+  text-align: center;
+  border-radius: 50%;
+  transition: 0.3s;
+  cursor: pointer;
+  border: 1px solid #f4f4f4;
+  color: #f4f4f4;
+  margin-right: 5px;
+}
+
+/* Iconos de redes sociales */
+.section .contentfo .social a span {
+  font-size: 1.5rem;
+  color: #f4f4f4;
+  margin: 0 5px;
+  transition: 0.3s;
+}
+
+.right .contentfo .social a span:hover {
+  color: #ff2f00;
+  transform: scale(1.1);
+}
+
+/* Enlaces de redes sociales */
+.right .contentfo .social {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  text-transform: uppercase;
+}
+
+/* Estilos para los enlaces de redes sociales */
+.right .contentfo .social a .facebook {
+  color: #3b5998;
+}
+
+.right .contentfo .social a .instagram {
+  color: #e4405f;
+}
+
+.right .contentfo .social a .whatsapp {
+  color: #25d366;
+}
+
+/* Estilos para el formulario de suscripción */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input[type="email"] {
+  padding: 10px;
+  margin-bottom: 10px;
+  width: 100%;
+  border: 1px solid #f4f4f4;
+  border-radius: 5px;
+  color: #333;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #ff2f00;
+  border: none;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #d82400;
+}
+
+.phone {
+  display: flex;
+  margin-top: 10px; /* Agrega un pequeño margen superior */
+}
+.email {
+  display: flex;
+  margin-top: 10px; /* Agrega un pequeño margen superior */
+}
+/* Enlaces de privacidad y términos */
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.footer-link {
+  color: #f4f4f4;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #ff2f00;
+}
+
+/* Estilos de responsividad */
+@media screen and (max-width: 1024px) {
+  .containerFooter {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .containerFooter .section {
+    flex-basis: 100%;
+    padding: 15px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .section h2 {
+    font-size: 1rem;
+  }
+
+  .section .contentfo p,
+  .section .contentfo .text {
+    font-size: 0.9rem;
+  }
+}
+
+/* Estilos para los elementos del contacto */
+.containerFooter .left .contentfo {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.phone, .email {
+  display: flex;
+  align-items: center; /* Alinea icono y texto */
+}
+
+.phone .fas, .email .fas {
+  font-size: 30px;
+  margin-right: 10px;
+  color: white !important; /* Icono en blanco por defecto */
+  transition: color 0.3s ease-in-out; /* Efecto suave */
+}
+
+/* Hover para los iconos de contacto */
+.phone:hover .fas, .email:hover .fas {
+  color: #66bb6a !important; /* Verde claro al pasar el mouse */
+}
+

@@ -1,0 +1,294 @@
+/* Estilo general para los campos de texto */
+/*Elimine contacto, modifique el height y ppuse en auto*/
+/*En contact quite el padding-top y agregue el clontainer para modificarlo 
+y agregue el height y un padding tanto superior como inferior*/
+
+.contact {
+  height: auto;
+  width: 100%;
+  background: #ffffff;
+}
+
+.contact .container{
+  height: auto;
+  width: 100%;
+  padding: 50px ;
+}
+.contact-form .input-block {
+  position: relative;
+  margin-bottom: 25px; /* Aumento la separación entre los campos */
+}
+
+/* Estilo del input y textarea */
+.contact-form .form-control {
+  width: 100%;
+  padding: 15px 10px;
+  font-size: 15px;
+  border: none;
+  border-bottom: 2px solid #9d1e24;  /* Franja roja en la parte inferior */
+  outline: none;
+  background-color: transparent;
+  transition: all 0.3s ease-out; /* Transición para los inputs */
+}
+
+/* Estilo de la etiqueta */
+.contact-form .input-block label {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: #aaa;
+  pointer-events: none; /* Para evitar que la etiqueta interfiera con la entrada */
+  transition: all 0.3s ease-out; /* Animación de transición */
+}
+
+/* Cuando el campo tiene foco o tiene contenido, la etiqueta sube y se reduce */
+.contact-form .form-control:focus + label,
+.contact-form .form-control:not(:placeholder-shown) + label {
+  top: -10px;
+  font-size: 14px;
+  color: #9d1e24;
+  font-weight: 600;
+}
+
+/* Estilo para los campos de texto con clase "textarea" */
+.contact-form .input-block.textarea .form-control {
+  height: auto;
+  resize: none; /* Deshabilita el cambio de tamaño manual */
+}
+
+/* Habilitar tamaño ajustable para el cuadro de mensaje */
+.contact-form .textarea {
+  resize: vertical; /* Permite redimensionar el campo solo en vertical */
+}
+
+/* Estilo para los campos de nombre y apellido (al costado) */
+.contact-form .col-half {
+  width: 48%; /* 48% para que quepan dos al lado */
+  margin-right: 4%; /* Separación entre los campos */
+}
+
+.contact-form .col-half:last-child {
+  margin-right: 0; /* Sin margen en el último campo */
+}
+
+/* Separación extra en el campo de Nombre */
+.contact-form .col-half:first-child {
+  margin-top: 30px; /* Separación adicional en la parte superior del campo de Nombre */
+}
+
+/* Estilo para el botón */
+.contact-form .btn {
+  width: 100%;
+  max-width: 200px;
+  padding: 10px;
+  margin: 20px auto;
+  background-color: transparent;
+  border: 2px solid #9d1e24;
+  color: #9d1e24;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contact-form .btn:hover {
+  background-color: #9d1e24;
+  color: white;
+}
+
+/* Normalizar autocompletado para los navegadores */
+input:-webkit-autofill,
+textarea:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0px 1000px white inset;
+  box-shadow: 0 0 0px 1000px white inset;
+  -webkit-text-fill-color: #333;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  box-shadow: 0 0 5px #9d1e24;
+  border-color: #9d1e24;
+}
+
+/* Estilos para cuando el formulario se muestra en pantallas pequeñas */
+@media screen and (max-width: 600px) {
+  .contacto {
+    padding: 15px;
+    margin: 10px;
+  }
+
+  .formulario {
+    padding: 10px;
+    margin-bottom: 10px;
+  }
+
+  .btn {
+    width: 70%; /* Botón ajustado en pantallas pequeñas */
+    margin: 20px auto;
+  }
+
+  .contact-form .col-half {
+    width: 100%; /* En pantallas pequeñas, los campos ocupan todo el ancho */
+    margin-right: 0;
+  }
+}
+
+/* Ajustes para pantallas medianas (tabletas, hasta 768px) */
+@media screen and (max-width: 768px) {
+  .contacto {
+    padding: 15px;
+  }
+
+  .formulario {
+    padding: 12px;
+    margin-bottom: 15px;
+  }
+
+  .btn {
+    width: 70%; /* Botón ajustado en pantallas medianas */
+    margin: 20px auto;
+  }
+
+  .contact-form .col-half {
+    width: 48%; /* 48% en tabletas para mantener los campos lado a lado */
+    margin-right: 4%;
+  }
+}
+
+/* Ajustes para pantallas grandes (laptops, hasta 1024px) */
+@media screen and (max-width: 1024px) {
+  .contacto {
+    width: 80%;
+    padding: 20px;
+    margin: 20px;
+  }
+
+  .formulario {
+    padding: 14px;
+    margin-bottom: 20px;
+  }
+
+  .btn {
+    width: 50%; /* Botón centrado en pantallas grandes */
+  }
+}
+
+/* Ajustes para pantallas más grandes (pantallas de escritorio, más de 1024px) */
+@media screen and (min-width: 1025px) {
+  .contacto {
+    width: 70%;
+    padding: 25px;
+    margin: 30px;
+  }
+
+  .formulario {
+    padding: 16px;
+    margin-bottom: 30px;
+  }
+
+  .btn {
+    width: 50%; /* Botón centrado en pantallas grandes */
+  }
+}
+
+/* Ajustes específicos cuando la pantalla es menor a 955px */
+@media screen and (max-width: 955px) {
+  .contact-form .col-half {
+    width: 48%; /* Los campos de nombre y apellido ocupan 48% del ancho */
+    margin-right: 4%;
+  }
+
+  .contact-form .col-half:first-child {
+    margin-top: 0; /* Eliminar el margen superior en pantallas más pequeñas */
+  }
+
+  /* En pantallas muy pequeñas, forzamos que se acomoden los campos correctamente */
+  .contact-form .col-half:last-child {
+    margin-right: 0; /* Asegura que no haya margen extra en el último campo */
+  }
+}
+
+/*MOOOOOOOOOODIFIQUEEEEEEEEEEEEEEEEEEEEEEEEEEE*/
+/* Estilo del cuadro de información (Info) */
+.contact .col-md-5 {
+  display: flex;
+  /*Modifique a centrado y no justificado*/
+  text-align: center;
+  align-items: center;
+  /*Elimine el padding  y modifique a centrado y no justificado*/
+  
+}
+
+/* Estilo del cuadro de información */
+.contact .card.bg-secondarys {
+  background-color: #000000; /* Fondo negro */
+  color: white; /* Texto blanco por defecto */
+  padding: 25px;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  border: 2px solid transparent; /* Borde inicial transparente */
+}
+
+/* Animación al pasar el mouse sobre el cuadro de información */
+.contact .card.bg-secondarys:hover {
+  transform: scale(1.05); /* Efecto de acercamiento */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* Sombra más profunda */
+  border-color: #9d1e24; /* Borde rojo al pasar el ratón */
+}
+
+/* Estilo del texto "Info" */
+.contact .card-body h1 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: white; /* Texto "Info" en blanco */
+  text-decoration: underline; /* Aplica subrayado */
+  text-decoration-color: #9d1e24; /* Color del subrayado (rojo) */
+}
+
+
+
+
+
+/* Estilo para los íconos dentro del cuadro de info */
+.contact .card-body p i {
+  margin-right: 10px;
+  font-size: 18px;
+  transition: color 0.3s ease; /* Transición para el cambio de color */
+  color: white; /* Íconos en blanco */
+}
+
+/* Cambio de color en los íconos al pasar el ratón */
+.contact .card-body p i:hover {
+  color: #9d1e24; /* Íconos en rojo al pasar el ratón */
+}
+
+/* Estilo del texto dentro del cuadro de información */
+.contact .card-body p {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: white; /* Texto dentro del cuadro en blanco */
+}
+
+/* Ajuste específico para pantallas menores a 768px */
+@media screen and (max-width: 768px) {
+  .contact {
+    padding-bottom: 40px; /* Espacio extra en la parte inferior */
+    height: auto;  /* Permitir que el contenedor crezca según el contenido */
+    min-height: 100vh;  /* Asegura que el contenedor ocupe toda la altura de la pantalla */
+  }
+
+  .contact .col-md-5 {
+    width: 100%;
+    margin-top: 20px;
+    padding-bottom: 20px; /* Espacio extra en la parte inferior del cuadro de información */
+  }
+
+  .contact .card.bg-secondarys {
+    width: 90%;
+    margin: 0 auto;
+  }
+}

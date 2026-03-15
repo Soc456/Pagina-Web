@@ -1,0 +1,68 @@
+/* Estilos específicos para los popups de subtalleres */
+.popup-subtaller .modal-content {
+    border-radius: 15px;
+    background-color: #f7f7f7; /* Color de fondo diferente */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 0.5s ease-in-out;
+  }
+  
+  .popup-subtaller .modal-header {
+    background-color: #007bff; /* Color diferente en el header */
+    color: white;
+    border-radius: 15px 15px 0 0;
+  }
+  
+  .popup-subtaller .modal-title {
+    font-weight: bold;
+    font-size: 24px;
+  }
+  
+  .popup-subtaller .modal-body {
+    padding: 20px;
+    font-size: 16px;
+    color: #333;
+  }
+  
+  
+  .popup-subtaller .btn-close {
+    background-color: white;
+    border-radius: 50%;
+    padding: 5px;
+  }
+  
+  .popup-subtaller .modal-footer {
+    border-top: none;
+    justify-content: center;
+  }
+  
+  .popup-subtaller .modal-dialog {
+    max-width: 650px; /* Aumenta el ancho del modal */
+    width: 90%; /* Hace que ocupe el 90% del ancho de la pantalla */
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  .modal-footer {
+    display: flex;
+    justify-content: center;
+    background-color: #f9f9f9;
+    border-top: 1px solid #ddd;
+  }
+  
+  .btn-secondary {
+    background-color: #ff0000 !important; /* Color de fondo rojo */
+    border-color: #ff0000 !important; /* Borde rojo */
+    color: #ffffff !important; /* Texto blanco */
+    width: 100px !important; /* Ajusta el ancho según lo necesites */
+    text-align: center !important; /* Asegura que el texto esté centrado */
+  }
+  
+  .btn-secondary:hover {
+    background-color: #cc0000 !important; /* Color más oscuro al pasar el mouse */
+    border-color: #cc0000 !important;
+  }
+
+  

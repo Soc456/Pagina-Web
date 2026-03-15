@@ -1,0 +1,58 @@
+/* Estilo para el contenido del modal */
+.modal-content {
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  padding: 30px;
+}
+
+.modal-header {
+  background-color: #e05b50;
+  color: #fff;
+  border-bottom: 2px solid #fff;
+}
+
+.modal-header .btn-close {
+  color: #fff;
+}
+
+.modal-body {
+  font-size: 1rem;
+  color: #555;
+}
+
+.modal-body h4 {
+  margin-top: 20px;
+  color: #333;
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: center;
+  background-color: #f9f9f9;
+  border-top: 1px solid #ddd;
+}
+
+.btn-secondary {
+  background-color: #ff0000 !important; /* Color de fondo rojo */
+  border-color: #ff0000 !important; /* Borde rojo */
+  color: #ffffff !important; /* Texto blanco */
+  width: 100px !important; /* Ajusta el ancho según lo necesites */
+  text-align: center !important; /* Asegura que el texto esté centrado */
+}
+
+.btn-secondary:hover {
+  background-color: #cc0000 !important; /* Color más oscuro al pasar el mouse */
+  border-color: #cc0000 !important;
+}
+
+.modal-dialog {
+  max-width: 720px; /* Aumenta el ancho del modal según lo necesites */
+  width: 90% !important; /* Ajusta el porcentaje según tu preferencia */
+  transition: transform 0.3s ease-in-out !important; /* Suaviza la animación */
+}
+
+.modal-dialog:hover {
+  transform: scale(1.02) !important; /* Aumenta un 2% el tamaño */
+}
+
+  /* Modal Fin */

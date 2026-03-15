@@ -1,0 +1,169 @@
+/* General */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+.all-content {
+  background-color: #f4f4f4;
+}
+
+/* Home Content */
+#home {
+  width: 100%;
+  height: 100vh;
+  background-image: url('https://aprende.com/wp-content/uploads/2021/01/tipos-de-lideres.gif');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  font-family: "Roboto", sans-serif;
+}
+
+.content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  padding-bottom: 50px;
+}
+
+/* Animación de entrada */
+@keyframes fadeInBounce {
+  0% {
+    opacity: 0;
+    transform: translateY(-60px);
+  }
+  50% {
+    opacity: 0.7;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.content h3 {
+  font-size: 40px;
+  color: #e0e7e9;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+  font-weight: 600;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+  line-height: 1.2;
+  animation: fadeInBounce 1.2s ease-out;
+}
+
+/* Aliados */
+#aliados {
+  padding: 4rem 0;
+  background: #ffffff;
+  font-family: "Roboto", sans-serif;
+}
+
+#aliados h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #333;
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+
+#aliados p {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #777;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Botones */
+button {
+  background-color: #FF6F61;
+  color: white;
+  font-size: 1rem;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+
+button:hover {
+  background-color: #e05b50;
+  transform: translateY(-2px);
+}
+
+/* Pantallas pequeñas */
+@media screen and (max-width: 768px) {
+  .content h3 {
+    font-size: 32px;
+  }
+
+  #aliados h2 {
+    font-size: 2rem;
+  }
+
+  #aliados p {
+    font-size: 1rem;
+  }
+
+}
+
+/* Responsividad */
+@media screen and (max-width: 1024px) {
+  #home {
+    padding: 15px;
+    background-size: cover; /* Escala la imagen sin perder contenido */
+  }
+  .content h3 {
+    font-size: clamp(2rem, 4vw, 2.5rem);
+  }
+  #aliados h2 {
+    font-size: clamp(1.8rem, 3.5vw, 2rem);
+  }
+  #aliados p {
+    font-size: clamp(0.95rem, 2vw, 1rem);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  #home {
+    padding: 10px;
+    background-size: cover;
+    background-position: center top; /* Centra la imagen */
+  }
+  .content h3 {
+    font-size: clamp(1.8rem, 3.5vw, 2rem);
+  }
+  #aliados h2 {
+    font-size: clamp(1.6rem, 3vw, 1.8rem);
+  }
+  #aliados p {
+    font-size: clamp(0.9rem, 1.8vw, 0.95rem);
+  }
+}
+
+@media screen and (max-width: 480px) {
+  #home {
+    padding: 5px;
+    background-size: cover;
+    background-position: center top;
+    min-height: 90vh; /* Ajusta la altura mínima para que el contenido no se corte */
+  }
+  .content h3 {
+    font-size: clamp(1.4rem, 3vw, 1.5rem);
+  }
+  #aliados h2 {
+    font-size: clamp(1.3rem, 2.5vw, 1.5rem);
+  }
+  #aliados p {
+    font-size: clamp(0.85rem, 1.5vw, 0.9rem);
+  }
+}
